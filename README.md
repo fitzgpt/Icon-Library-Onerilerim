@@ -1,3 +1,5 @@
+
+
 # 🚀 Icon Library Önerilerim
 
 Modern web ve mobil projelerinizde kullanabileceğiniz, çoğunlukla ücretsiz ve açık kaynaklı ikon kütüphanelerinin küratörlüğünü yaptığım kapsamlı bir listedir. 
@@ -55,4 +57,4 @@ Listede olmayan ama kesinlikle olması gerektiğini düşündüğünüz kütüph
 ---
 
 ## 📜 Lisans
-Bu proje [MIT](LICENSE) lisansı altındadır. Listelenen kütüphanelerin kendi lisanslarını kontrol etmeyi unutmayın (Genellikle MIT/Apache 2.0).
+Bu proje MIT lisansı altındadır. Listelenen kütüphanelerin kendi lisanslarını kontrol etmeyi unutmayın (Genellikle MIT/Apache 2.0).
